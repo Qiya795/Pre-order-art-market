@@ -5,7 +5,7 @@
     "steps": {
         "extensions": {
             "commands": [
-                "install-php-extensions ctype curl dom fileinfo filter gd hash mbstring openssl pcre pdo pdo_mysql session tokenizer xml zip"
+                "install-php-extensions ctype curl dom fileinfo filter gd hash mbstring openssl pcre pdo pdo_mysql pdo_pgsql pgsql session tokenizer xml zip"
             ]
         }
     }
