@@ -1,8 +1,6 @@
 {
 	admin off
-	frankenphp {
-		worker /app/public/index.php
-	}
+	frankenphp
 }
 
 :8000 {
