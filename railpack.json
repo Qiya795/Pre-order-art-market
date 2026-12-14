@@ -1,0 +1,13 @@
+{
+    "packages": {
+        "node": "22",
+        "php": "8.4"
+    },
+    "steps": {
+        "extensions": {
+            "commands": [
+                "install-php-extensions ctype curl dom fileinfo filter gd hash iconv intl libxml mbstring openssl pcre pdo pdo_mysql pdo_pgsql pgsql session simplexml tokenizer xml xmlreader xmlwriter zip zlib"
+            ]
+        }
+    }
+}
