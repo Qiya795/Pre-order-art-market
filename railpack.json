@@ -1,4 +1,7 @@
 {
+    "packages": {
+        "node": "22"
+    },
     "steps": {
         "extensions": {
             "commands": [
