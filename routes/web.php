@@ -24,7 +24,7 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::post('/login', [AdminAuthController::class, 'login']);
     });
 
-    Route::middleware(['auth', 'admin'])->group(function () {
+    Route::middleware(['auth', 'admin', 'cache.headers:no_store;no_cache;must_revalidate;private'])->group(function () {
         Route::get('/dashboard', [AdminDashboardController::class, 'index'])->name('dashboard');
         Route::post('/logout', [AdminAuthController::class, 'logout'])->name('logout');
 
@@ -40,7 +40,7 @@ Route::prefix('admin')->name('admin.')->group(function () {
     });
 
     Route::get('/orders/{order}/payment-proof', [AdminOrderController::class, 'paymentProof'])
-        ->middleware('admin')
+        ->middleware(['admin', 'cache.headers:no_store;no_cache;must_revalidate;private'])
         ->name('orders.payment-proof');
 });
 

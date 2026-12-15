@@ -1,6 +1,6 @@
 @unless (request()->routeIs('home'))
     <div class="back-bar mb-3">
-        <button type="button" id="page-back" class="btn btn-outline-secondary" data-fallback-url="{{ $backUrl }}">
+        <button type="button" id="page-back" class="btn btn-outline-secondary" data-fallback-url="{{ $backUrl }}" data-back-action="{{ request()->routeIs('admin.login') ? 'fallback' : 'history' }}">
             <i class="bi bi-arrow-left me-1" aria-hidden="true"></i>Kembali
         </button>
     </div>
