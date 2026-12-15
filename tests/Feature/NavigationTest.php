@@ -56,9 +56,18 @@ class NavigationTest extends TestCase
             ->assertSee('admin-sidebar-collapsed')
             ->assertSee('Perubahan yang belum disimpan akan hilang')
             ->assertSee('Pesanan Terbaru')
+            ->assertDontSee('id="page-back"', false)
             ->assertDontSee('Menu Utama')
             ->assertDontSee('Kelola Periode PO')
             ->assertDontSee('Kelola Produk');
+    }
+
+    public function test_admin_order_list_keeps_the_back_button(): void
+    {
+        $this->actingAs(User::factory()->create())
+            ->get(route('admin.orders.index'))
+            ->assertOk()
+            ->assertSee('id="page-back"', false);
     }
 
     public function test_authenticated_admin_pages_are_not_cached_by_the_browser(): void
