@@ -282,7 +282,7 @@
 
                 hasUnsavedChanges = false;
                 const referrerIsSameOrigin = document.referrer && new URL(document.referrer).origin === window.location.origin;
-                if (referrerIsSameOrigin) {
+                if (referrerIsSameOrigin && backButton.dataset.backAction !== 'fallback') {
                     window.history.back();
                 } else {
                     window.location.assign(backButton.dataset.fallbackUrl);
