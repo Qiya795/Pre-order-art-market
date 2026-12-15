@@ -43,6 +43,10 @@
                 <div>
                     <p class="small text-muted mb-1">Pesanan terbaru</p>
                     <p class="h3 fw-bold mb-0">{{ $orders->count() }}</p>
+<<<<<<< HEAD
+=======
+                    <small class="text-muted">Maksimal 10 pesanan</small>
+>>>>>>> 297422705371bda51c8492070b2259212dfb05ff
                 </div>
             </div>
         </article>
