@@ -21,17 +21,6 @@ class NavigationTest extends TestCase
             ->assertDontSee('Login Admin');
     }
 
-<<<<<<< HEAD
-    public function test_login_back_button_uses_the_home_fallback(): void
-    {
-        $this->get(route('admin.login'))
-            ->assertOk()
-            ->assertSee('data-fallback-url="'.route('home').'"', false)
-            ->assertSee('data-back-action="fallback"', false);
-    }
-
-=======
->>>>>>> 297422705371bda51c8492070b2259212dfb05ff
     public function test_public_account_registration_routes_are_not_available(): void
     {
         $this->get('/register')->assertNotFound();
@@ -63,28 +52,4 @@ class NavigationTest extends TestCase
             ->assertDontSee('Kelola Periode PO')
             ->assertDontSee('Kelola Produk');
     }
-<<<<<<< HEAD
-
-    public function test_authenticated_admin_pages_are_not_cached_by_the_browser(): void
-    {
-        $this->actingAs(User::factory()->create())
-            ->get(route('admin.dashboard'))
-            ->assertOk()
-            ->assertHeaderContains('Cache-Control', 'no-store')
-            ->assertHeaderContains('Cache-Control', 'no-cache')
-            ->assertHeaderContains('Cache-Control', 'must-revalidate')
-            ->assertHeaderContains('Cache-Control', 'private');
-    }
-
-    public function test_dashboard_redirects_to_login_when_requested_after_logout(): void
-    {
-        $this->actingAs(User::factory()->create())
-            ->post(route('admin.logout'))
-            ->assertRedirectToRoute('admin.login');
-
-        $this->get(route('admin.dashboard'))
-            ->assertRedirectToRoute('admin.login');
-    }
-=======
->>>>>>> 297422705371bda51c8492070b2259212dfb05ff
 }

@@ -6,11 +6,7 @@
     "keywords": ["laravel", "framework"],
     "license": "MIT",
     "require": {
-<<<<<<< HEAD
-        "php": "^8.3",
-=======
         "php": "^8.4",
->>>>>>> 297422705371bda51c8492070b2259212dfb05ff
         "laravel/framework": "^13.17",
         "laravel/tinker": "^3.0",
         "phpoffice/phpspreadsheet": "^5.11"

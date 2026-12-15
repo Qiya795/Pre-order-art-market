@@ -9,14 +9,8 @@
             <div class="row align-items-center g-4">
                 <div class="col-lg-8">
                     <span class="badge rounded-pill bg-light text-dark mb-3">ART MARKET · PRE-ORDER MERCHANDISE</span>
-<<<<<<< HEAD
-                    <h1 class="display-6 fw-bold mb-3">A Little Piece of Art,<br class="d-none d-md-block"> A Story to Keep.</h1><br class="d-none d-md-block">
-                    <h4 class="mb-3 bold-white-50 ">Temukan merchandise dari karya dan cerita favoritmu.</h4>
-                    <p class="mb-4 text-white-50">Koleksi pilihan, dibuat untuk menemani hal-hal yang kamu sukai. Pesan melalui periode pre-order yang tersedia.</p>
-=======
                     <h1 class="display-6 fw-bold mb-3">Karya favoritmu,<br class="d-none d-md-block"> dibuat penuh cerita.</h1>
                     <p class="mb-4 text-white-50">Temukan koleksi art merchandise pilihan dan pesan selama periode pre-order berlangsung.</p>
->>>>>>> 297422705371bda51c8492070b2259212dfb05ff
                     <div class="d-flex flex-wrap gap-2">
                         <a class="btn btn-dark" href="#periode-po">Jelajahi Periode <i class="bi bi-arrow-down ms-2" aria-hidden="true"></i></a>
                         <a class="btn btn-outline-light" href="{{ route('public.po.status') }}"><i class="bi bi-search me-1" aria-hidden="true"></i>Cek Pesanan</a>
